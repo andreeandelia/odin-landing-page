@@ -64,7 +64,7 @@ button {
     font-weight: 600;
 }
 
-.call-to-action {
+.info-section {
     padding: 0px 250px 100px;
     text-align: center;
 }
@@ -92,4 +92,21 @@ button {
 
 .card img {
     border-radius: 10px;
+}
+
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 400px;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+p.author {
+    text-align: right;
+    margin-right: 30px;
 }
