@@ -63,3 +63,33 @@ button {
     border-radius: 8px;
     font-weight: 600;
 }
+
+.call-to-action {
+    padding: 0px 250px 100px;
+    text-align: center;
+}
+
+.text-info{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.card {
+    width: 200px;
+}
+
+.card p {
+    color: #1F2937;
+}
+
+.card img {
+    border-radius: 10px;
+}
